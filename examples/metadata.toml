@@ -1,0 +1,26 @@
+# Put this file in the same folder as the audio files or pass explictly with --metadata
+
+title = "Frankenstein"
+author = "Mary Shelley"
+narrator = "Dan Stevens"
+sort_title = "Frankenstein"
+sort_album = "Frankenstein"
+sort_author = "Shelley, Mary"
+publisher = "Audible Studios"
+publication_date = "2013-10-29"
+original_publication_date = "1818"
+language = "en"
+genre = "Classics; Horror"
+abridged = false
+asin = "B00FQRCM9O"
+copyright = "℗2013 Audible, Inc."
+description = """\
+  Dan Stevens narrates Mary Shelley's novel about Victor Frankenstein, \
+  his creation, and the consequences of his attempt to create life."""
+
+# Other optional keys (use empty string to clear field)
+# subtitle = ""
+# series = ""
+# book_number = ""
+# isbn = ""
+# cover = "cover.jpg"
